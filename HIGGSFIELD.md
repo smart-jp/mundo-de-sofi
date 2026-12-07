@@ -19,7 +19,7 @@ Cute 2D cartoon illustration for a preschool kids mobile game, chibi proportions
 
 ### Descripción de Sofi (pegar en todo lo de Sofi)
 ```
-a 4-year-old girl with fair skin, rosy cheeks, big dark brown eyes, dark brown hair pulled back tightly in a ballet bun, happy open smile
+a 4-year-old girl with fair skin, rosy cheeks, big dark brown eyes, dark brown hair pulled back tightly in a ballet bun, happy open smile, no tiara, no crown, no hair accessories
 ```
 
 ### Descripción de Cleo
@@ -43,7 +43,7 @@ Los vestidos son imágenes de **Sofi completa** ya vestida (es lo que mejor sale
 | `sofi-tutu-lila.png` | Tutú lila con estrellas | wearing a lavender leotard and a lavender tulle tutu with little golden stars, cream tights, no shoes |
 | `sofi-princesa.png` | Vestido de princesa | wearing a long pink princess ball gown with puffy sleeves and sparkles, no shoes visible under the gown |
 
-> Importante: **sin zapatos ni accesorios** en estas; los zapatos y coronas se ponen encima.
+> Importante: **sin zapatos, sin corona y sin accesorios** en estas (la base ya dice `no tiara, no crown`). Los zapatos, coronas y diademas se ponen encima en el juego. Usa como referencia una de las Sofis que ya te gustaron para que salga igual.
 > (Si en `sofi-princesa` no se ven pies, está bien.)
 
 ---
