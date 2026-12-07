@@ -19,7 +19,7 @@ Cute 2D cartoon illustration for a preschool kids mobile game, chibi proportions
 
 ### Descripción de Sofi (pegar en todo lo de Sofi)
 ```
-a 4-year-old girl with fair skin, rosy cheeks, big dark brown eyes, dark brown hair pulled back tightly in a ballet bun, happy open smile, no tiara, no crown, no hair accessories
+a 4-year-old girl with fair skin, rosy cheeks, big dark brown eyes, blonde hair pulled back tightly in a ballet bun, happy open smile, no tiara, no crown, no hair accessories
 ```
 
 ### Descripción de Cleo
@@ -119,9 +119,9 @@ Con image-to-video de Higgsfield, anima cada avatar 5 segundos: `waving hello an
 ---
 
 ## Hecho ✅
-Ya están en el juego: las 6 Sofis, `corona-rosa`, `diadema-unicornio`, `corona-flores`, `mono-rosa`, `varita-estrella`, `alas-mariposa`, `alas-unicornio`, `collar-perlas`, `collar-arcoiris`, `zapatillas-ballet`, `crocs-rosas`, `botas-brillo`, `cleo` y `cleo-feliz`. Cleo usa el moño, la tiara y la diadema de Sofi.
+Ya están en el juego: las 6 Sofis, `corona-rosa`, `diadema-unicornio`, `corona-flores`, `mono-rosa`, `varita-estrella`, `alas-mariposa`, `alas-unicornio`, `collar-perlas`, `collar-arcoiris`, `zapatillas-ballet`, `crocs-rosas`, `botas-brillo`, `cleo`, `cleo-feliz`, `cleo-mono`, `cleo-corona`, `cleo-cuerno`, `cleo-panoleta` y `cuarto`.
 
-**Faltan:** `globo-unicornio`, `cleo-panoleta`, `cuarto` e `icono`. (Inés y Hana ya no: el teléfono está apagado por ahora.)
+**Faltan:** `globo-unicornio` e `icono`. (Inés y Hana ya no: el teléfono está apagado por ahora.)
 **Zapatos:** ahora se pide **un solo zapato** (el juego lo pone en cada pie).
 
 ## Cuando pongas un PNG nuevo

@@ -70,10 +70,10 @@ export const ITEMS = [
   { id: 'varita-estrella', slot: 'hand', src: 'assets/accesorios/varita-estrella', place: { a: 'hand', w: 150, dx: 0, dy: -50 } },
   { id: 'globo-unicornio', slot: 'hand', src: 'assets/accesorios/globo-unicornio', place: { a: 'hand', w: 190, dx: 6, dy: -90 } },
   // Cleo
-  { id: 'cleo-mono', slot: 'cleoHead', src: 'assets/accesorios/mono-rosa', place: { a: 'head', w: 100, dx: 48, dy: 26 } },
-  { id: 'cleo-corona', slot: 'cleoHead', src: 'assets/accesorios/corona-rosa', place: { a: 'head', w: 140, dx: 0, dy: 8 } },
-  { id: 'cleo-cuerno', slot: 'cleoHead', src: 'assets/accesorios/diadema-unicornio', place: { a: 'head', w: 170, dx: 0, dy: 10 } },
-  { id: 'cleo-panoleta', slot: 'cleoNeck', src: 'assets/cleo/cleo-panoleta', place: { a: 'neck', w: 190, dx: 0, dy: 10 } },
+  { id: 'cleo-mono', slot: 'cleoHead', src: 'assets/cleo/cleo-mono', place: { a: 'head', w: 100, dx: 48, dy: 26 } },
+  { id: 'cleo-corona', slot: 'cleoHead', src: 'assets/cleo/cleo-corona', place: { a: 'head', w: 118, dx: 0, dy: -24 } },
+  { id: 'cleo-cuerno', slot: 'cleoHead', src: 'assets/cleo/cleo-cuerno', place: { a: 'head', w: 210, dx: 0, dy: 4 } },
+  { id: 'cleo-panoleta', slot: 'cleoNeck', src: 'assets/cleo/cleo-panoleta', place: { a: 'neck', w: 150, dx: 0, dy: 52 } },
 ];
 
 export const CLEO = {
