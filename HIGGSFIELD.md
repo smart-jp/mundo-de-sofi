@@ -121,7 +121,7 @@ Con image-to-video de Higgsfield, anima cada avatar 5 segundos: `waving hello an
 ## Hecho ✅
 Ya están en el juego: las 6 Sofis, `corona-rosa`, `diadema-unicornio`, `corona-flores`, `mono-rosa`, `varita-estrella`, `alas-mariposa`, `alas-unicornio`, `collar-perlas`, `collar-arcoiris`, `zapatillas-ballet`, `crocs-rosas`, `botas-brillo`, `cleo` y `cleo-feliz`. Cleo usa el moño, la tiara y la diadema de Sofi.
 
-**Faltan:** `globo-unicornio`, `cleo-panoleta`, `ines`, `hana`, `cuarto` e `icono`.
+**Faltan:** `globo-unicornio`, `cleo-panoleta`, `cuarto` e `icono`. (Inés y Hana ya no: el teléfono está apagado por ahora.)
 **Zapatos:** ahora se pide **un solo zapato** (el juego lo pone en cada pie).
 
 ## Cuando pongas un PNG nuevo

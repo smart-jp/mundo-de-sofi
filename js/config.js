@@ -12,6 +12,9 @@
 //  Si algo queda chueco, ajusta estos números.
 // ============================================================
 
+// Teléfono para llamar a las primas. En false se oculta (el código sigue ahí).
+export const TELEFONO = false;
+
 export const OUTFITS = [
   { id: 'leotardo', name: 'Leotardo', src: 'assets/sofi/sofi-leotardo',
     anchors: { head: [182, 62, 10, 1.0], bun: [236, 50, 10, 1.0], neck: [168, 205], back: [170, 270], hand: [300, 332],

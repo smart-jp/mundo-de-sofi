@@ -31,7 +31,7 @@
 
     <nav class="bar">
       <button class="big-btn" id="btnRopero"><span>👗</span><small>Ropero</small></button>
-      <button class="big-btn" id="btnTelefono"><span>📱</span><small>Teléfono</small></button>
+      <button class="big-btn" id="btnTelefono" data-telefono><span>📱</span><small>Teléfono</small></button>
       <button class="big-btn" id="btnBailar"><span>💃</span><small>¡Bailar!</small></button>
       <button class="big-btn" id="btnFoto"><span>📸</span><small>Foto</small></button>
     </nav>
@@ -103,9 +103,9 @@
   <section id="papas" class="overlay hidden">
     <div class="panel papas-panel">
       <h2>⚙️ Papás</h2>
-      <p class="hint">Videos y voces de las primas para las llamadas. Se guardan <b>solo en este iPhone</b> (no se suben a internet). Hazlo desde la app ya instalada.</p>
-      <div id="papasList"></div>
-      <hr>
+      <p class="hint" data-telefono>Videos y voces de las primas para las llamadas. Se guardan <b>solo en este iPhone</b> (no se suben a internet). Hazlo desde la app ya instalada.</p>
+      <div id="papasList" data-telefono></div>
+      <hr data-telefono>
       <button class="pill" id="btnResetRopa">👗 Reiniciar ropa</button>
       <button class="pill" id="btnBorrarFotos">🗑️ Borrar todas las fotos</button>
     </div>

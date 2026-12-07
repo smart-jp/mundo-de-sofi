@@ -1,5 +1,5 @@
 import {
-  OUTFITS, ITEMS, TABS, SOFI_LAYERS, CLEO_LAYERS, CLEO, ROOM, PRIMAS, FRASES,
+  OUTFITS, ITEMS, TABS, SOFI_LAYERS, CLEO_LAYERS, CLEO, ROOM, PRIMAS, FRASES, TELEFONO,
 } from './config.js';
 import { unlockAudio, sfx, danceMusic, say, unlockSpeech, stopSpeech } from './audio.js';
 import { idbGet, idbSet, idbDel } from './store.js';
@@ -617,6 +617,7 @@ async function loadCustom() {
   }
 }
 function renderPapas() {
+  if (!TELEFONO) return;
   const list = $('#papasList');
   list.innerHTML = '';
   for (const p of PRIMAS) {
@@ -672,7 +673,8 @@ resolveAsset(ROOM).then((u) => { $('#scene').style.backgroundImage = `url("${u}"
 renderAll();
 sofiEl.classList.add('idle');
 buildPhone();
-loadCustom();
+if (TELEFONO) loadCustom();
+else document.querySelectorAll('[data-telefono]').forEach((el) => el.remove());
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   navigator.serviceWorker.register('sw.js').catch(() => {});
