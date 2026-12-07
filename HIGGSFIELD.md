@@ -119,9 +119,9 @@ Con image-to-video de Higgsfield, anima cada avatar 5 segundos: `waving hello an
 ---
 
 ## Hecho ✅
-Ya están en el juego: las 6 Sofis, `corona-rosa`, `diadema-unicornio`, `corona-flores`, `mono-rosa`, `varita-estrella`, `alas-mariposa`, `alas-unicornio`, `collar-perlas`, `collar-arcoiris`, `zapatillas-ballet`, `crocs-rosas`, `botas-brillo`, `cleo`, `cleo-feliz`, `cleo-mono`, `cleo-corona`, `cleo-cuerno`, `cleo-panoleta` y `cuarto`.
+Ya están en el juego: las 6 Sofis, `corona-rosa`, `diadema-unicornio`, `corona-flores`, `mono-rosa`, `varita-estrella`, `alas-mariposa`, `alas-unicornio`, `collar-perlas`, `collar-arcoiris`, `zapatillas-ballet`, `crocs-rosas`, `botas-brillo`, `cleo`, `cleo-feliz`, `cleo-mono`, `cleo-corona`, `cleo-cuerno`, `cleo-panoleta` , `cuarto` e `icono`.
 
-**Faltan:** `globo-unicornio` e `icono`. (Inés y Hana ya no: el teléfono está apagado por ahora.)
+**Faltan:** `globo-unicornio`. (Inés y Hana ya no: el teléfono está apagado por ahora.)
 **Zapatos:** ahora se pide **un solo zapato** (el juego lo pone en cada pie).
 
 ## Cuando pongas un PNG nuevo
