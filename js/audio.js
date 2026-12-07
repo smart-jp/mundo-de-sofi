@@ -73,7 +73,71 @@ export const sfx = {
   hangup() { [784, 523].forEach((f, i) => tone(f, i * 0.12, 0.2, { type: 'triangle', vol: 0.2 })); },
 };
 
-// Musiquita de baile (~6 s)
+// ---------- Música de fondo (en loop) ----------
+let musicBuf = null, musicSrc = null, musicGain = null, musicOn = true, musicUrl = null;
+const VOL_FONDO = 0.28, VOL_BAILE = 0.75;
+
+export function setupMusic(url, on) { musicUrl = url; musicOn = on; }
+
+async function loadMusic() {
+  if (musicBuf || !ctx || !musicUrl) return musicBuf;
+  const data = await (await fetch(musicUrl)).arrayBuffer();
+  musicBuf = await new Promise((ok, bad) => ctx.decodeAudioData(data, ok, bad));
+  return musicBuf;
+}
+
+export async function startMusic() {
+  if (!musicOn || musicSrc || !ctx) return;
+  const buf = await loadMusic().catch(() => null);
+  if (!buf || musicSrc || !musicOn) return;
+  musicGain = ctx.createGain();
+  musicGain.gain.setValueAtTime(0.0001, ctx.currentTime);
+  musicGain.gain.exponentialRampToValueAtTime(VOL_FONDO, ctx.currentTime + 1.5);
+  musicGain.connect(ctx.destination);
+  musicSrc = ctx.createBufferSource();
+  musicSrc.buffer = buf;
+  musicSrc.loop = true;
+  musicSrc.connect(musicGain);
+  musicSrc.start();
+}
+
+export function stopMusic() {
+  if (!musicSrc) return;
+  const src = musicSrc, g = musicGain, t = ctx.currentTime;
+  g.gain.cancelScheduledValues(t);
+  g.gain.setValueAtTime(g.gain.value, t);
+  g.gain.linearRampToValueAtTime(0, t + 0.4);
+  src.stop(t + 0.45);
+  musicSrc = musicGain = null;
+}
+
+export function toggleMusic() {
+  musicOn = !musicOn;
+  if (musicOn) startMusic(); else stopMusic();
+  return musicOn;
+}
+
+export const hasMusic = () => !!musicSrc;
+
+// Sube el volumen mientras Sofi baila
+export function musicBoost(ms) {
+  if (!musicGain) return false;
+  const g = musicGain.gain, t = ctx.currentTime;
+  g.cancelScheduledValues(t);
+  g.setValueAtTime(g.value, t);
+  g.linearRampToValueAtTime(VOL_BAILE, t + 0.3);
+  g.setValueAtTime(VOL_BAILE, t + ms / 1000);
+  g.linearRampToValueAtTime(VOL_FONDO, t + ms / 1000 + 1);
+  return true;
+}
+
+// Pausa cuando la app se va a segundo plano
+document.addEventListener('visibilitychange', () => {
+  if (!ctx) return;
+  if (document.hidden) ctx.suspend(); else ctx.resume();
+});
+
+// Musiquita de baile (~6 s), solo si no hay música de fondo
 export function danceMusic() {
   if (!ctx) return;
   const melody = [659, 784, 880, 784, 659, 587, 523, 587, 659, 784, 880, 1047, 988, 880, 784, 0];

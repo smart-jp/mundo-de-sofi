@@ -1,6 +1,6 @@
 // Service worker: funciona sin internet y se actualiza solo.
 // Estrategia: responde del caché y en segundo plano trae la versión nueva.
-const CACHE = 'mundo-sofi-v8';
+const CACHE = 'mundo-sofi-v9';
 
 const CORE = [
   './', 'index.html', 'css/style.css', 'manifest.webmanifest',
@@ -25,7 +25,8 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin) return;
   // Videos y audios: directo a la red (Safari necesita "range requests")
-  if (/\.(mp4|mov|m4a|mp3|webm)$/i.test(url.pathname)) return;
+  // (la música de fondo sí se guarda: se descarga entera con fetch)
+  if (/\.(mp4|mov|m4a|mp3|webm)$/i.test(url.pathname) && !url.pathname.includes('/assets/musica/')) return;
 
   e.respondWith(
     caches.open(CACHE).then(async (cache) => {

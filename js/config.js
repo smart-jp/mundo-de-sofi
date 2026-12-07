@@ -85,6 +85,9 @@ export const CLEO = {
 
 export const ROOM = 'assets/escenario/cuarto';
 
+// Canción de fondo (se repite). Para cambiarla, reemplaza el archivo.
+export const MUSICA = 'assets/musica/fondo.m4a';
+
 // ---------- Primas (teléfono) ----------
 export const PRIMAS = [
   {

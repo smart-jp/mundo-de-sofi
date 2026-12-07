@@ -116,6 +116,7 @@ button { font-family: inherit; color: inherit; border: 0; cursor: pointer; touch
   box-shadow: 0 6px 0 rgba(232,80,142,.35); transition: transform .1s;
 }
 .big-btn span { font-size: 40px; line-height: 1; }
+.big-btn.off { opacity: .6; }
 .big-btn small { font-size: 14px; font-weight: 800; }
 .big-btn:active, .icon-btn:active, .tile:active, .tab:active, .ph-round:active, .pill:active { transform: scale(.92); }
 .big-btn:disabled { opacity: .5; }

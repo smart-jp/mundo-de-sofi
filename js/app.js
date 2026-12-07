@@ -1,7 +1,10 @@
 import {
-  OUTFITS, ITEMS, TABS, SOFI_LAYERS, CLEO_LAYERS, CLEO, ROOM, PRIMAS, FRASES, TELEFONO,
+  OUTFITS, ITEMS, TABS, SOFI_LAYERS, CLEO_LAYERS, CLEO, ROOM, PRIMAS, FRASES, TELEFONO, MUSICA,
 } from './config.js';
-import { unlockAudio, sfx, danceMusic, say, unlockSpeech, stopSpeech } from './audio.js';
+import {
+  unlockAudio, sfx, danceMusic, say, unlockSpeech, stopSpeech,
+  setupMusic, startMusic, toggleMusic, musicBoost,
+} from './audio.js';
 import { idbGet, idbSet, idbDel } from './store.js';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -257,7 +260,7 @@ let dancing = false;
 $('#btnBailar').onclick = async () => {
   if (dancing) return;
   dancing = true;
-  const ms = danceMusic() || 6000;
+  const ms = musicBoost(6000) ? 6000 : (danceMusic() || 6000);
   animate(sofiEl, 'anim-dance', Math.min(ms, 6000));
   cleoEl.classList.add('anim-hop');
   confetti(ms - 1500);
@@ -665,7 +668,21 @@ $('#btnResetRopa').onclick = () => { state = { ...DEFAULT }; save(); renderAll()
 $('#btnBorrarFotos').onclick = () => { if (confirm('¿Borrar todas las fotos?')) setPhotos([]); };
 
 // ============ Inicio ============
-document.addEventListener('pointerdown', unlockAudio, { capture: true });
+const MUSIC_KEY = 'mundoSofi.musica';
+const musicOn = localStorage.getItem(MUSIC_KEY) !== 'no';
+setupMusic(MUSICA, musicOn);
+function paintMusic(on) {
+  $('#btnMusica span').textContent = on ? '🎵' : '🔇';
+  $('#btnMusica').classList.toggle('off', !on);
+}
+paintMusic(musicOn);
+$('#btnMusica').onclick = () => {
+  const on = toggleMusic();
+  localStorage.setItem(MUSIC_KEY, on ? 'si' : 'no');
+  paintMusic(on);
+  sfx.pop();
+};
+document.addEventListener('pointerdown', () => { unlockAudio(); startMusic(); }, { capture: true });
 document.addEventListener('dblclick', (e) => e.preventDefault());
 document.addEventListener('gesturestart', (e) => e.preventDefault());
 
