@@ -82,10 +82,10 @@ Encuadre cuadrado 1024×1024, cuerpo completo, **sentada de frente**, mismo encu
 Accesorios de Cleo (carpeta `assets/cleo/`, cuadrados, objeto solo):
 | Archivo | Prompt |
 |---|---|
-| `cleo-mono.png` | small pink bow for a dog's head |
-| `cleo-corona.png` | tiny golden crown with pink gems |
-| `cleo-cuerno.png` | unicorn horn headband for a dog, golden spiral horn with flowers |
-| `cleo-panoleta.png` | rainbow bandana for a dog's neck, triangle shape |
+| ~~`cleo-mono`, `cleo-corona`, `cleo-cuerno`~~ | Ya no hacen falta: Cleo usa el moño, la tiara y la diadema de unicornio de Sofi |
+| `cleo-panoleta.png` | `a single rainbow pastel bandana neckerchief, folded triangle shape, product shot of the object only, no animal, no dog, no character, nobody wearing it, isolated on plain white background` |
+
+> Si Higgsfield insiste en dibujar un perrito, quita la palabra *dog* del prompt y agrega *product shot, object only, no animal*.
 
 ---
 
@@ -119,9 +119,9 @@ Con image-to-video de Higgsfield, anima cada avatar 5 segundos: `waving hello an
 ---
 
 ## Hecho ✅
-Ya están en el juego: las 6 Sofis, `corona-rosa`, `diadema-unicornio`, `corona-flores`, `mono-rosa`, `varita-estrella`, `alas-mariposa`, `alas-unicornio`, `collar-perlas`, `collar-arcoiris`, `zapatillas-ballet`, `crocs-rosas`, `botas-brillo` y `cleo`.
+Ya están en el juego: las 6 Sofis, `corona-rosa`, `diadema-unicornio`, `corona-flores`, `mono-rosa`, `varita-estrella`, `alas-mariposa`, `alas-unicornio`, `collar-perlas`, `collar-arcoiris`, `zapatillas-ballet`, `crocs-rosas`, `botas-brillo`, `cleo` y `cleo-feliz`. Cleo usa el moño, la tiara y la diadema de Sofi.
 
-**Faltan:** `globo-unicornio`, `cleo-feliz`, `cleo-mono`, `cleo-corona`, `cleo-cuerno`, `cleo-panoleta`, `ines`, `hana`, `cuarto` e `icono`.
+**Faltan:** `globo-unicornio`, `cleo-panoleta`, `ines`, `hana`, `cuarto` e `icono`.
 **Zapatos:** ahora se pide **un solo zapato** (el juego lo pone en cada pie).
 
 ## Cuando pongas un PNG nuevo
