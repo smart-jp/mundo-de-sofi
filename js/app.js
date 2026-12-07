@@ -43,20 +43,41 @@ const save = () => localStorage.setItem(KEY, JSON.stringify(state));
 const itemById = (id) => ITEMS.find((i) => i.id === id);
 
 // ============ Personajes ============
+// Convierte un accesorio + anclas del personaje en capas {src, x, y, w, r, flip}
+function placeItem(it, anchors) {
+  const p = it.place;
+  const a = anchors && anchors[p.a];
+  if (!a) return [];
+  if (p.a === 'feet') {
+    return a.map(([x, y, r], i) => ({ src: it.src, x: x + p.dx, y: y + p.dy, w: p.w, r, flip: i === 1 }));
+  }
+  const [ax, ay, r = 0, s = 1] = a;
+  const rad = (r * Math.PI) / 180;
+  // el desplazamiento gira junto con la cabeza
+  const dx = (p.dx * Math.cos(rad) - p.dy * Math.sin(rad)) * s;
+  const dy = (p.dx * Math.sin(rad) + p.dy * Math.cos(rad)) * s;
+  return [{ src: it.src, x: ax + dx, y: ay + dy, w: p.w * s, r }];
+}
 function sofiLayers(st) {
+  const outfit = OUTFITS.find((o) => o.id === st.outfit) || OUTFITS[0];
   return SOFI_LAYERS.flatMap((L) => {
-    if (L === 'BODY') return [{ src: (OUTFITS.find((o) => o.id === st.outfit) || OUTFITS[0]).src }];
+    if (L === 'BODY') return [{ src: outfit.src }];
     const it = st[L] && itemById(st[L]);
-    return it ? [{ src: it.src, place: it.place }] : [];
+    return it ? placeItem(it, outfit.anchors) : [];
   });
 }
 function cleoLayers(st, happy) {
   return CLEO_LAYERS.flatMap((L) => {
-    if (L === 'BODY') return [{ src: happy ? CLEO.feliz : CLEO.base, body: true }];
+    if (L === 'BODY') return [{ src: happy ? cleoFeliz : CLEO.base }];
     const it = st[L] && itemById(st[L]);
-    return it ? [{ src: it.src, place: it.place }] : [];
+    return it ? placeItem(it, CLEO.anchors) : [];
   });
 }
+// Si no hay dibujo de "Cleo feliz" pero sí de Cleo, usa el mismo
+let cleoFeliz = CLEO.feliz;
+Promise.all([resolveAsset(CLEO.base), resolveAsset(CLEO.feliz)]).then(([b, f]) => {
+  if (b.endsWith('.png') && f.endsWith('.svg')) cleoFeliz = CLEO.base;
+});
 function renderLayers(box, layers, W, H) {
   box.innerHTML = '';
   for (const l of layers) {
@@ -64,11 +85,11 @@ function renderLayers(box, layers, W, H) {
     im.className = 'layer';
     im.alt = '';
     im.draggable = false;
-    if (l.place) {
-      const { x, y, w } = l.place;
-      im.style.left = ((x - w / 2) / W) * 100 + '%';
-      im.style.top = ((y - w / 2) / H) * 100 + '%';
-      im.style.width = (w / W) * 100 + '%';
+    if (l.w) {
+      im.style.left = ((l.x - l.w / 2) / W) * 100 + '%';
+      im.style.top = ((l.y - l.w / 2) / H) * 100 + '%';
+      im.style.width = (l.w / W) * 100 + '%';
+      if (l.r || l.flip) im.style.transform = `rotate(${l.r || 0}deg)${l.flip ? ' scaleX(-1)' : ''}`;
     } else {
       im.classList.add('body');
     }
@@ -258,9 +279,14 @@ async function drawLayers(ctx, layers, x, y, w, h, W, H) {
   layers.forEach((l, i) => {
     const im = imgs[i];
     if (!im) return;
-    if (l.place) {
-      const s = (l.place.w / W) * w;
-      ctx.drawImage(im, x + ((l.place.x - l.place.w / 2) / W) * w, y + ((l.place.y - l.place.w / 2) / H) * h, s, s);
+    if (l.w) {
+      const s = (l.w / W) * w;
+      ctx.save();
+      ctx.translate(x + (l.x / W) * w, y + (l.y / H) * h);
+      ctx.rotate(((l.r || 0) * Math.PI) / 180);
+      if (l.flip) ctx.scale(-1, 1);
+      ctx.drawImage(im, -s / 2, -s / 2, s, s);
+      ctx.restore();
     } else {
       // body: "contain" dentro de la caja
       const r = Math.min(w / im.width, h / im.height);

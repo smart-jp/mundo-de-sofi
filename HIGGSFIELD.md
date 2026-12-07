@@ -58,9 +58,9 @@ Prompt: ESTILO + `single object only, no character, front view, isolated` + lo d
 | `diadema-unicornio.png` | Cabeza | unicorn headband with a golden spiral horn, pastel ears and small flowers |
 | `corona-flores.png` | Cabeza | flower crown of pastel pink, lilac and white flowers |
 | `mono-rosa.png` | Cabeza | big pink satin hair bow |
-| `zapatillas-ballet.png` | Zapatos | a pair of pink satin ballet slippers, front view, side by side |
-| `crocs-rosas.png` | Zapatos | a pair of lilac pink kids clogs with cute charms (strawberry, flower), front view, side by side |
-| `botas-brillo.png` | Zapatos | a pair of sparkly silver glitter kids boots, front view, side by side |
+| `zapatillas-ballet.png` | Zapatos | ONE single pink satin ballet slipper (only one shoe), seen from the front, toe pointing down |
+| `crocs-rosas.png` | Zapatos | ONE single pink kids clog with cute charms (strawberry, flower), only one shoe, seen from the front |
+| `botas-brillo.png` | Zapatos | ONE single sparkly silver glitter kids ankle boot, only one, seen from the front |
 | `collar-perlas.png` | Cuello | small pearl necklace with a pink heart pendant |
 | `collar-arcoiris.png` | Cuello | colorful rainbow bead necklace |
 | `alas-unicornio.png` | Espalda | pair of small rainbow pastel fairy wings, spread open, front view |
@@ -117,6 +117,10 @@ Con image-to-video de Higgsfield, anima cada avatar 5 segundos: `waving hello an
 | `icono.png` | cuadrado 1024×1024, **sin transparencia** | ESTILO + descripción de Sofi + `cute face portrait wearing a pink tiara, rainbow and sparkles behind, pink background, app icon, no text` |
 
 ---
+
+## Hecho ✅
+Ya están en el juego: las 6 Sofis, `corona-rosa`, `diadema-unicornio`, `corona-flores`, `mono-rosa` y `cleo`.
+**Zapatos:** ahora se pide **un solo zapato** (el juego lo pone en cada pie).
 
 ## Cuando pongas un PNG nuevo
 
