@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Mundo de Sofi</title>
+  <meta name="theme-color" content="#FF9EC4">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Mundo de Sofi">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="scene">
+    <header class="top">
+      <button id="btnGaleria" class="icon-btn" aria-label="Fotos">🖼️</button>
+      <h1 class="title"><span>Mundo</span> <span>de</span> <span>Sofi</span></h1>
+      <button id="btnPapas" class="icon-btn papas" aria-label="Papás (mantener presionado)">⚙️</button>
+    </header>
+
+    <div id="stage">
+      <div id="sofi" class="char sofi"></div>
+      <div id="cleo" class="char cleo"></div>
+    </div>
+    <div id="bubble" class="bubble hidden"></div>
+
+    <nav class="bar">
+      <button class="big-btn" id="btnRopero"><span>👗</span><small>Ropero</small></button>
+      <button class="big-btn" id="btnTelefono"><span>📱</span><small>Teléfono</small></button>
+      <button class="big-btn" id="btnBailar"><span>💃</span><small>¡Bailar!</small></button>
+      <button class="big-btn" id="btnFoto"><span>📸</span><small>Foto</small></button>
+    </nav>
+  </div>
+
+  <!-- Ropero -->
+  <section id="drawer" class="sheet" aria-hidden="true">
+    <div class="tabs" id="tabs"></div>
+    <div class="grid" id="grid"></div>
+    <button class="done-btn" id="btnLista">¡Lista! ✨</button>
+  </section>
+
+  <!-- Teléfono -->
+  <section id="phone" class="overlay hidden">
+    <div class="device">
+      <div class="horn"></div>
+      <div class="screen">
+        <div class="ph-home">
+          <div class="ph-status"><span class="ph-time">9:41</span><span>🦄</span><span>📶 🔋</span></div>
+          <div class="ph-contacts" id="contacts"></div>
+          <div class="ph-display" id="display"></div>
+          <div class="ph-keypad" id="keypad"></div>
+          <div class="ph-actions">
+            <button class="ph-round green" id="btnMarcar">📞</button>
+            <button class="ph-round soft" id="btnBorrarNum">⌫</button>
+          </div>
+        </div>
+
+        <div class="ph-calling hidden">
+          <div class="ring-avatar"><img alt=""></div>
+          <div class="ph-name"></div>
+          <div class="ph-sub">Llamando…</div>
+          <button class="ph-round red hang">📞</button>
+        </div>
+
+        <div class="ph-incall hidden">
+          <div class="remote">
+            <img alt="">
+            <video playsinline webkit-playsinline preload="auto"></video>
+          </div>
+          <div class="incall-top"><span class="ph-name"></span><span class="ph-timer">00:00</span></div>
+          <div class="caption hidden"></div>
+          <div class="self"><div class="char mini"></div></div>
+          <button class="ph-round red hang">📞</button>
+        </div>
+      </div>
+    </div>
+    <button class="overlay-close" id="btnCerrarTel" aria-label="Cerrar">✖️</button>
+  </section>
+
+  <!-- Galería -->
+  <section id="gallery" class="overlay hidden">
+    <div class="panel">
+      <h2>📸 Mis fotos</h2>
+      <div class="photos" id="photos"></div>
+      <div class="viewer hidden" id="viewer">
+        <img alt="">
+        <div class="viewer-actions">
+          <button class="pill" id="btnCompartir">📤 Enviar</button>
+          <button class="pill" id="btnBorrarFoto">🗑️</button>
+          <button class="pill" id="btnVolver">⬅️</button>
+        </div>
+      </div>
+    </div>
+    <button class="overlay-close" data-close aria-label="Cerrar">✖️</button>
+  </section>
+
+  <!-- Papás -->
+  <section id="papas" class="overlay hidden">
+    <div class="panel papas-panel">
+      <h2>⚙️ Papás</h2>
+      <p class="hint">Videos y voces de las primas para las llamadas. Se guardan <b>solo en este iPhone</b> (no se suben a internet). Hazlo desde la app ya instalada.</p>
+      <div id="papasList"></div>
+      <hr>
+      <button class="pill" id="btnResetRopa">👗 Reiniciar ropa</button>
+      <button class="pill" id="btnBorrarFotos">🗑️ Borrar todas las fotos</button>
+    </div>
+    <button class="overlay-close" data-close aria-label="Cerrar">✖️</button>
+  </section>
+
+  <div id="fx"></div>
+  <div id="flash"></div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

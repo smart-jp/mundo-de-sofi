@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"><rect width="400" height="400" fill="#FFE0CC"/>
+  <circle cx="95" cy="190" r="38" fill="#2f1d16" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="305" cy="190" r="38" fill="#2f1d16" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110,400 Q120,320 200,310 Q280,320 290,400Z" fill="#FFB3C7" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="185" y="270" width="30" height="50" fill="#FFE1D0" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="88" fill="#FFE1D0" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M112,195 C110,118 160,108 200,108 C240,108 290,118 288,195 C276,160 246,150 228,150 L200,128 L172,150 C150,150 124,160 112,195Z" fill="#2f1d16" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+          <circle cx="118" cy="170" r="10" fill="#FFD54F" stroke="#5a3b4a" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/><circle cx="282" cy="170" r="10" fill="#FFD54F" stroke="#5a3b4a" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+  <ellipse cx="172" cy="210" rx="13" ry="16" fill="#3b2418"/><ellipse cx="228" cy="210" rx="13" ry="16" fill="#3b2418"/>
+  <circle cx="177" cy="204" r="5" fill="#fff"/><circle cx="233" cy="204" r="5" fill="#fff"/>
+  <ellipse cx="148" cy="240" rx="15" ry="9" fill="#FF8FAB" opacity=".55"/><ellipse cx="252" cy="240" rx="15" ry="9" fill="#FF8FAB" opacity=".55"/>
+  <path d="M178,245 Q200,272 222,245Z" fill="#E0566F" stroke="#5a3b4a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+  <g transform="translate(320,300) rotate(-15)"><circle r="30" fill="#FFE1D0" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M-20,-25 L-22,-50 M-5,-30 L-5,-58 M10,-28 L14,-55" stroke-linejoin="round" stroke-linecap="round" stroke="#FFE1D0" stroke-width="14"/></g></svg>

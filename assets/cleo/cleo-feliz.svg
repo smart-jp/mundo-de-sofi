@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <path class="tail" d="M285,320 Q350,290 345,220 Q360,260 330,300" fill="#2b2430" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M340,225 Q352,240 345,255" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="200" cy="300" rx="100" ry="85" fill="#2b2430" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150,225 Q200,215 250,225 L245,330 Q200,350 155,330Z" fill="#FFFFFF" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="160" cy="370" rx="32" ry="20" fill="#FFFFFF" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="240" cy="370" rx="32" ry="20" fill="#FFFFFF" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M170,250 L165,365 M230,250 L235,365" stroke="#5a3b4a" stroke-width="4"/>
+  <path d="M110,95 L95,30 Q140,40 150,85Z" fill="#2b2430" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M290,95 L305,30 Q260,40 250,85Z" fill="#2b2430" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="140" rx="95" ry="82" fill="#2b2430" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M188,70 Q200,62 212,70 L222,140 Q250,150 250,180 Q240,212 200,215 Q160,212 150,180 Q150,150 178,140Z" fill="#FFFFFF"/>
+  <path d="M150,140 Q165,126 180,140" fill="none" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M220,140 Q235,126 250,140" fill="none" stroke="#5a3b4a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="168" rx="15" ry="11" fill="#1a1416"/><circle cx="195" cy="164" r="4" fill="#fff"/>
+  <path d="M180,182 Q200,225 220,182Z" fill="#E0566F" stroke="#5a3b4a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+  <ellipse cx="148" cy="178" rx="13" ry="8" fill="#FF8FAB" opacity=".5"/><ellipse cx="252" cy="178" rx="13" ry="8" fill="#FF8FAB" opacity=".5"/></svg>
