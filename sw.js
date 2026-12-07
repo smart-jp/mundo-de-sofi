@@ -1,6 +1,6 @@
 // Service worker: funciona sin internet y se actualiza solo.
 // Estrategia: responde del caché y en segundo plano trae la versión nueva.
-const CACHE = 'mundo-sofi-v3';
+const CACHE = 'mundo-sofi-v4';
 
 const CORE = [
   './', 'index.html', 'css/style.css', 'manifest.webmanifest',

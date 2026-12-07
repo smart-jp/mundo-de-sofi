@@ -56,13 +56,13 @@ export const ITEMS = [
   // Zapatos (una imagen de un zapato; se pone en cada pie)
   { id: 'zapatillas-ballet', slot: 'feet', src: 'assets/accesorios/zapatillas-ballet', place: { a: 'feet', w: 62, dx: 0, dy: -6 } },
   { id: 'crocs-rosas', slot: 'feet', src: 'assets/accesorios/crocs-rosas', place: { a: 'feet', w: 70, dx: 0, dy: -10 } },
-  { id: 'botas-brillo', slot: 'feet', src: 'assets/accesorios/botas-brillo', place: { a: 'feet', w: 72, dx: 0, dy: -26 } },
+  { id: 'botas-brillo', slot: 'feet', src: 'assets/accesorios/botas-brillo', place: { a: 'feet', w: 96, dx: 0, dy: -30 } },
   // Collares
-  { id: 'collar-perlas', slot: 'neck', src: 'assets/accesorios/collar-perlas', place: { a: 'neck', w: 90, dx: 0, dy: 0 } },
-  { id: 'collar-arcoiris', slot: 'neck', src: 'assets/accesorios/collar-arcoiris', place: { a: 'neck', w: 90, dx: 0, dy: -4 } },
+  { id: 'collar-perlas', slot: 'neck', src: 'assets/accesorios/collar-perlas', place: { a: 'neck', w: 96, dx: 0, dy: 22 } },
+  { id: 'collar-arcoiris', slot: 'neck', src: 'assets/accesorios/collar-arcoiris', place: { a: 'neck', w: 96, dx: 0, dy: 20 } },
   // Alas
-  { id: 'alas-unicornio', slot: 'back', src: 'assets/accesorios/alas-unicornio', place: { a: 'back', w: 380, dx: 0, dy: 0 } },
-  { id: 'alas-mariposa', slot: 'back', src: 'assets/accesorios/alas-mariposa', place: { a: 'back', w: 380, dx: 0, dy: 0 } },
+  { id: 'alas-unicornio', slot: 'back', src: 'assets/accesorios/alas-unicornio', place: { a: 'back', w: 360, dx: 0, dy: 0 } },
+  { id: 'alas-mariposa', slot: 'back', src: 'assets/accesorios/alas-mariposa', place: { a: 'back', w: 360, dx: 0, dy: 0 } },
   // Mano
   { id: 'varita-estrella', slot: 'hand', src: 'assets/accesorios/varita-estrella', place: { a: 'hand', w: 150, dx: 0, dy: -50 } },
   { id: 'globo-unicornio', slot: 'hand', src: 'assets/accesorios/globo-unicornio', place: { a: 'hand', w: 190, dx: 6, dy: -90 } },
