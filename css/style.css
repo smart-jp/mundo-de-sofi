@@ -33,12 +33,13 @@ button { font-family: inherit; color: inherit; border: 0; cursor: pointer; touch
   display: flex; align-items: center; justify-content: space-between; z-index: 5;
 }
 .title {
-  margin: 0; font-size: clamp(24px, 7vw, 34px); font-weight: 900; letter-spacing: .5px;
+  margin: 0; font-size: clamp(22px, 6.4vw, 32px); font-weight: 900; letter-spacing: .5px;
   text-shadow: 0 3px 0 #fff, 0 0 14px #fff;
 }
-.title span:nth-child(1) { color: #FF5C9A; }
-.title span:nth-child(2) { color: #A57BFF; }
-.title span:nth-child(3) { color: #3FB6E8; }
+.title span:nth-child(1) { color: #FFA94D; }
+.title span:nth-child(2) { color: #FF5C9A; }
+.title span:nth-child(3) { color: #A57BFF; }
+.title span:nth-child(4) { color: #3FB6E8; }
 .icon-btn {
   width: 52px; height: 52px; border-radius: 50%; font-size: 26px;
   background: rgba(255,255,255,.8); box-shadow: 0 4px 0 rgba(90,59,74,.15);

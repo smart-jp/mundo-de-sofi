@@ -1,4 +1,4 @@
-# Mundo de Sofi — Assets para Higgsfield
+# El Mundo de Sofi — Assets para Higgsfield
 
 Guarda cada imagen con **exactamente** el nombre indicado dentro de `assets/` (por carpeta).
 Cuando tengas una, la pones en su lugar y el juego la usa automáticamente (reemplaza al dibujo temporal).

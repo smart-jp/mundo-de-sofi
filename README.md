@@ -1,4 +1,4 @@
-# Mundo de Sofi 🩰🦄🐶
+# El Mundo de Sofi 🩰🦄🐶
 
 Juego para vestir a Sofi y a su perrita Cleo, bailar, tomar fotos y "videollamar" a sus primas Inés y Hana.
 Es una PWA: se instala en el iPhone desde Safari y funciona sin internet.

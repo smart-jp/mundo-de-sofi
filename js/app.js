@@ -293,8 +293,8 @@ async function takePhoto() {
   ctx.fillStyle = '#fff';
   ctx.strokeStyle = '#E8508E';
   ctx.lineWidth = 10;
-  ctx.strokeText('Mundo de Sofi', c.width / 2, 110);
-  ctx.fillText('Mundo de Sofi', c.width / 2, 110);
+  ctx.strokeText('El Mundo de Sofi', c.width / 2, 110);
+  ctx.fillText('El Mundo de Sofi', c.width / 2, 110);
   ctx.font = '800 30px ui-rounded, system-ui, sans-serif';
   const fecha = new Date().toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric' });
   ctx.lineWidth = 8;
@@ -372,8 +372,8 @@ $('#btnBorrarFoto').onclick = () => {
 $('#btnCompartir').onclick = async () => {
   try {
     const blob = await (await fetch(getPhotos()[viewing])).blob();
-    const file = new File([blob], 'mundo-de-sofi.jpg', { type: 'image/jpeg' });
-    if (navigator.canShare({ files: [file] })) await navigator.share({ files: [file], title: 'Mundo de Sofi' });
+    const file = new File([blob], 'el-mundo-de-sofi.jpg', { type: 'image/jpeg' });
+    if (navigator.canShare({ files: [file] })) await navigator.share({ files: [file], title: 'El Mundo de Sofi' });
   } catch {}
 };
 $('#btnGaleria').onclick = () => {
