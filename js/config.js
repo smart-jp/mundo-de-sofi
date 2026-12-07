@@ -68,7 +68,7 @@ export const ITEMS = [
   { id: 'alas-mariposa', slot: 'back', src: 'assets/accesorios/alas-mariposa', place: { a: 'back', w: 360, dx: 0, dy: 0 } },
   // Mano
   { id: 'varita-estrella', slot: 'hand', src: 'assets/accesorios/varita-estrella', place: { a: 'hand', w: 150, dx: 0, dy: -50 } },
-  { id: 'globo-unicornio', slot: 'hand', src: 'assets/accesorios/globo-unicornio', place: { a: 'hand', w: 190, dx: 6, dy: -90 } },
+  { id: 'globo-unicornio', slot: 'hand', src: 'assets/accesorios/globo-unicornio', place: { a: 'hand', w: 250, dx: 8, dy: -110 } },
   // Cleo
   { id: 'cleo-mono', slot: 'cleoHead', src: 'assets/cleo/cleo-mono', place: { a: 'head', w: 100, dx: 48, dy: 26 } },
   { id: 'cleo-corona', slot: 'cleoHead', src: 'assets/cleo/cleo-corona', place: { a: 'head', w: 118, dx: 0, dy: -24 } },
