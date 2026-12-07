@@ -694,5 +694,11 @@ if (TELEFONO) loadCustom();
 else document.querySelectorAll('[data-telefono]').forEach((el) => el.remove());
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  navigator.serviceWorker.register('sw.js').catch(() => {});
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
+  // Cuando llega una versión nueva, recarga una vez para usarla ya.
+  let hadController = !!navigator.serviceWorker.controller, reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController && !reloaded) { reloaded = true; location.reload(); }
+    hadController = true;
+  });
 }
